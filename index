@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOSMASCAPOS</title>
+</head>
+<body>
+    <h1> LOS MAS CAPOS Y QUE PASA </h1>
+        <H2> rafuker su papa </H2>
+        <div>
+        <img src="./ervinaso.png" alt="ervinasor">
+    </div>
+<table border="1">
+            <thead>
+                <th>Apodos</th>
+                <th>Habilidad</th>
+                <th>Nivel de Pelea</th>
+            </thead>
+            <Tbody>
+                <tr>
+                <td>Ervinasor/Brainiack/Sasukekun</td>
+                <td>
+                <nav>
+                    <Ul>
+                        <li>Papeo del infinito</li>
+                        <li>Control Mental</li>
+                        <li>Barbilla de Acero</li>
+                    </Ul>
+                </nav>
+                </td>
+                <td>99</td>
+              </tr>
+              <tr>  
+              <td>Cofran/Fransuag/Francotirador</td>
+                <td>
+                <nav>
+                    <Ul>
+                        <li>Messismo</li>
+                        <li>Dios del Mario kart</li>
+                        <li>Habitacion del Tiempo</li>
+                    </Ul>
+                </nav>
+                </td>
+                <td>99</td>
+              </tr>  
+              <tr>
+              <td>Lalo/Negro/Papitomirey</td>
+                <td>
+                <nav>
+                    <Ul>
+                        <li>Capacidad de Sobrepensar Infinita</li>
+                        <li>Reaccion Sobrehumana</li>
+                        <li>Capaz de Romper Vasos Sin Tocarlos</li>
+                    </Ul>
+                </nav>
+                </td>
+                <td>99</td>
+              </tr>  
+              <tr>
+              <td>Rafuker/Rafollado/Elgenio</td>
+                <td>
+                <nav>
+                    <Ul>
+                        <li>Delirio Del Infinito</li>
+                        <li>Risa Ezquisofrenica</li>
+                        <li>Capaz Infinita de Odio</li>
+                    </Ul>
+                </nav>
+                </td>
+                <td>99</td>
+              </tr>
+
+
+
+</body>
+</html>
